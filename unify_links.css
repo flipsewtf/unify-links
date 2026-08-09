@@ -1,0 +1,79 @@
+/* --- conversion visibility swap --- */
+.npf-link-block:not([data-converted='true']) {
+    display: none;
+}
+
+.custom-link-block[data-converted='true'] {
+    display: block;
+}
+
+/* --- link header (title bar) --- */
+a.link-header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    background-color: gray;
+    color: black;
+    padding: 20px;
+    border-radius: 8px 8px 0 0;
+}
+
+/* when no description, close off all corners */
+a.link-header:not(:has(+ .link-description)) {
+    border-radius: 8px;
+}
+
+/* --- arrow icon --- */
+a.link-header svg.link-icon {
+    flex-shrink: 0;
+    width: 16px;
+    height: 16px;
+    stroke-width: 3.2;
+    transition: transform 0.2s ease;
+}
+
+a.link-header:hover svg.link-icon {
+    transform: translateX(5px);
+}
+
+/* --- title + site name --- */
+a.link-header .link-title-wrap {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+}
+
+a.link-header .link-title-wrap span.link-title {
+    font-size: 16px;
+    line-height: 1.5;
+    font-weight: 700;
+}
+
+a.link-header .link-title-wrap span.site-url {
+    font-size: 11px;
+    letter-spacing: 0.05rem;
+    text-transform: uppercase;
+}
+
+/* --- optional poster thumbnail --- */
+a.link-header .link-poster {
+    width: 80px;
+    height: 80px;
+    margin-right: 20px;
+    border-radius: 8px;
+    background-position: 50%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-clip: content-box;
+}
+
+/* --- description --- */
+p.link-description {
+    background: lightgray;
+    border: 1px solid black;
+    border-top: 0;
+    padding: 20px;
+    border-radius: 0 0 8px 8px;
+}

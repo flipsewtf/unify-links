@@ -1,0 +1,19 @@
+{block:link}
+    <div class="custom-link-block{block:Thumbnail} has-poster{/block:Thumbnail}">
+        <a {Target} href="{URL}" class="link-header" aria-label="{Name}{block:Host} ({Host}){/block:Host}">
+            {block:Thumbnail}
+                <div class="link-poster" aria-hidden="true" style="background-image:url({Thumbnail})"></div>
+            {/block:Thumbnail}
+            <div class="link-title-wrap">
+                <span class="link-title">{Name}</span>
+                {block:Host}
+                    <span class="site-url" aria-label="Host: {Host}">{Host}</span>
+                {/block:Host}
+            </div>
+            <svg class="link-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+        </a>
+        {block:Excerpt}
+            <p class="link-description">{Excerpt}</p>
+        {/block:Excerpt}
+    </div>
+{/block:link}
