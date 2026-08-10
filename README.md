@@ -4,7 +4,7 @@ This is a plugin to unify the design and style of Legacy and NPF Tumblr link blo
 
 This is an example of the output for both Legacy and NPF:
 
-![Screenshot of UnifyLinks](https://raw.githubusercontent.com/flipsewtf/Tumblr/main/Plugins/UnifyLinks/unify_links.jpg)
+![Screenshot of UnifyLinks](unify_links.jpg)
 
 _Link poster not displayed here. You can utilise CSS grid and grid-area to manipulate positions of layers and divs._
 
