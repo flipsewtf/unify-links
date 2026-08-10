@@ -1,7 +1,7 @@
 /*
 UnifyLinks Tumblr plugin
 -  https://mournstera.tumblr.com
--  https://github.com/flipsewtf/unify-links
+-  https://github.com/flipsewtf/tumblr-unify-links
 -  Version 2.0.0
 */
 
@@ -114,5 +114,5 @@ document.addEventListener('DOMContentLoaded', () => {
     const observer = new MutationObserver(() => {
         handleNPFLinks();
     });
-    observer.observe(document.body, {childList: true, subtree: true});
+    observer.observe(document.body, { childList: true, subtree: true });
 });
